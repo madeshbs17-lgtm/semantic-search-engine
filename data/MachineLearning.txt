@@ -1,0 +1,5 @@
+Machine learning is a branch of artificial intelligence that enables computers to learn from data without being explicitly programmed.
+
+It uses algorithms such as linear regression, decision trees, random forests, and support vector machines to identify patterns in data.
+
+Machine learning is widely used in recommendation systems, fraud detection, medical diagnosis, and predictive analytics.

@@ -1,0 +1,5 @@
+Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers.
+
+Deep learning models can automatically learn complex patterns from large amounts of data.
+
+Convolutional Neural Networks are commonly used in image recognition, while transformers are widely used in natural language processing.

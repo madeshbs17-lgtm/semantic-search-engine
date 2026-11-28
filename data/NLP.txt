@@ -1,0 +1,5 @@
+Natural Language Processing is a field of artificial intelligence that focuses on enabling computers to understand and process human language.
+
+NLP techniques include tokenization, stemming, lemmatization, named entity recognition, and sentiment analysis.
+
+Large language models use NLP techniques to understand and generate human-like text.
